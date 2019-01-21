@@ -10,3 +10,6 @@
     * étang
     * 
 
+## Guillaume
+
+* Programmer les IA pour le comportements des entités (PNJ)
