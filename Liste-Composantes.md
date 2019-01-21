@@ -14,7 +14,9 @@
 * Menu rotatif v1
 * Asset de planète Terre avec rotation
 * Gravité de type planétaire
-* Animation des modèles des entités
+* Modèles des entités
+    * Modèles
+    * Animations
 * script de changement de scène
 * script pour quitter le jeu
 
