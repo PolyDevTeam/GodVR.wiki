@@ -5,7 +5,7 @@
     * terre
     * titre et sous titre
     * boutons
-    * Fonts
+    * Police de caractère
 
 ## Composants de mécanique de jeu
 * Gestion des Inputs a la manette
