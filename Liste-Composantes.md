@@ -19,4 +19,6 @@
     * Animations
 * script de changement de scène
 * script pour quitter le jeu
-
+* Pouvoirs
+    * boule de feu
+    * météore ( en cours )
